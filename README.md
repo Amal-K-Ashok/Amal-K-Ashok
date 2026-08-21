@@ -25,7 +25,7 @@
 <td width="58%">
 
 👋 Hey, I'm Amal!
-I'm a Computer Engineering student with a growing focus on cybersecurity, threat analysis, AI, and practical software development.
+I'm a BTech graduate with a growing focus on cybersecurity, threat analysis, AI, and practical software development.
 
 🎓 B.Tech Computer Engineering — 2023–2026
 🔐 Cybersecurity & Threat Analysis
